@@ -1,4 +1,6 @@
 // @ts-check
+import dotenv from 'dotenv';
+dotenv.config();
 import { defineConfig, devices } from '@playwright/test';
 
 /**
@@ -27,7 +29,8 @@ export default defineConfig({
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
-    // baseURL: 'http://localhost:3000',
+     //baseURL: 'http://localhost:3000',
+     baseURL: 'https://opensource-demo.orangehrmlive.com',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
@@ -36,19 +39,27 @@ export default defineConfig({
   /* Configure projects for major browsers */
   projects: [
     {
-      name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
-    },
+    name: 'setup',
+    testMatch: /auth.setup.js/,
+  },
 
-    {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
+  {
+    name: 'login',
+    testMatch: /loginTest.spec.js/,
+    use: {
+      ...devices['Desktop Chrome'],
     },
+  },
 
-    {
-      name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
+  {
+    name: 'chromium',
+    testIgnore: /loginTest.spec.js|auth.setup.js/,
+    use: {
+      ...devices['Desktop Chrome'],
+      storageState: 'auth.json',
     },
+    dependencies: ['setup'],
+  },
 
     /* Test against mobile viewports. */
     // {

@@ -1,0 +1,12 @@
+[
+{
+"testCase":"searchForUser",
+"user1":"FMLName",
+"expected":"Success"
+},
+{
+    "testCase":"resetTheSearch",
+    "user2":"Subrata",
+    "expected":"userNameFieldBlank"
+}
+]
