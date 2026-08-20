@@ -13,7 +13,7 @@ export class PIMTest{
         this.firstNameField=page.getByPlaceholder('First Name');
         this.lastNameField=page.getByPlaceholder('Last Name');
         this.saveButton=page.locator('//button[@type="submit"]');
-        this.addedUser=page.locator("//h6[@class='oxd-text oxd-text--h6 --strong']");
+        this.addedUser=page.locator("//img[@class='employee-image']");
     }
     async searchByEmployeeName(employeeName){
         await this.navigateToPIMModule.click();

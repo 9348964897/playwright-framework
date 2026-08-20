@@ -16,8 +16,8 @@
     },
     {
         "testCase":"addEmployee",
-        "firstName":"Musa",
-        "lastName":"Mirkali",
+        "firstName":"Aone",
+        "lastName":"Takali",
         "expected":"employeeAdded"
     }
 ]
