@@ -1,0 +1,12 @@
+[
+{
+"testCase":"assignLeaveForAnEmployee",
+"employee":"A",
+"comment":"Added",
+"expected":"Success1"
+},
+{
+ "testCase":"navigateToApplyTab",
+ "expected":"Success2"
+}
+]

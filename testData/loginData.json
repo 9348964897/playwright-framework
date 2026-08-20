@@ -1,0 +1,20 @@
+[
+    {
+        "testCase":"loginWithValidCredentials",
+        "userName":"Admin",
+        "password":"admin123",
+        "expected":"success"
+    },
+    {
+        "testCase":"loginWithInValidCredentials",
+        "userName":"Sumin",
+        "password":"456",
+        "expected":"InvalidCredentialsError"
+    },
+    {
+        "testCase":"blankUserCredentials",
+        "userName":"",
+        "password":"",
+        "expected":"RequiredMessage"
+    }
+]

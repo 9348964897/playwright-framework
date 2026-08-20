@@ -1,0 +1,23 @@
+[
+    {
+        "testCase":"searchByEmployeeName",
+        "employeeName":"John",
+        "expected":"Success"
+    },
+    {
+        "testCase":"searchByEmployeeId",
+        "employeeId":"0566",
+        "expected":"matchingEmployeeRecordShouldVisible"
+    },
+    {
+        "testCase":"resetEmployeeNameField",
+        "employeeName":"Subrata",
+        "expected":"employeeNameShouldClear"
+    },
+    {
+        "testCase":"addEmployee",
+        "firstName":"Aone",
+        "lastName":"Takali",
+        "expected":"employeeAdded"
+    }
+]
